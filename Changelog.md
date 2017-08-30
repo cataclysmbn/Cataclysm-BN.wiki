@@ -7,3 +7,4 @@ Synchronization with CleverRaven/master omitted
 * Fix vehicle cache debugmsg spam
 * Buff UPS charger (drop the 10x cost multiplier to 2x), allow setting multiplier in json
 * Fix zlaves and pets not following
+* Add stripped-down version of tungn's No Silly Items mod. Unlike the full version, it doesn't blacklist any guns, as most of those are covered by No Fictional Weapons mod.
