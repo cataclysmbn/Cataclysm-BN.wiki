@@ -4,9 +4,8 @@
 
 1. Wiki contributors
 2. Music producers?
-3. ???
-
-**REQUESTING INPUT FROM COOLTHULU**
+3. Game design document
+4. ???
 
 ## Infrastructure: 
 
