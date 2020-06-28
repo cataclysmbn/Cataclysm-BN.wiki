@@ -1,0 +1,16 @@
+Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
+
+Gameplay:
+* Removed food freezing/heating/mushy mechanics, rot still affected by temperature
+* Removed animal waste product mechanics
+* Removed random cold and flu
+* Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
+* Crafting defaults to in inventory/on the ground, best workbench in radius is used anyway
+* Bows buffed
+* Crossbows buffed, easier to craft
+
+Performance:
+* Fires do not produce hot air and smoke, no longer affected by wind
+* Option to disable event bus system (in Debug tab) - removes one big cycle hog, but also achievements and statistics
+* Food isn't affected by radiant heat or hot air
+* Removed slow fd_clairvoyant check which only benefited Magiclysm, but slowed down everyone
