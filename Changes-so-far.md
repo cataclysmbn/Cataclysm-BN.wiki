@@ -6,6 +6,7 @@ Gameplay:
 * Removed random cold and flu
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
 * Crafting defaults to in inventory/on the ground, best workbench in radius is used anyway
+* Crafting in progress displays time left and crafting modifiers
 * Bows buffed
 * Crossbows buffed, easier to craft
 
