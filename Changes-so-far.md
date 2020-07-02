@@ -2,6 +2,7 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
 Gameplay:
 * Removed food freezing/heating/mushy mechanics, rot still affected by temperature
+* Remove obesity mechanics and most of stomach mechanics
 * Removed animal waste product mechanics
 * Removed random cold and flu
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
