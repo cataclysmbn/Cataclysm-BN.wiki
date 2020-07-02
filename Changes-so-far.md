@@ -15,6 +15,7 @@ Performance:
 * Option to disable event bus system (in Debug tab) - removes one big cycle hog, but also achievements and statistics
 * Food isn't affected by radiant heat or hot air
 * Removed slow fd_clairvoyant check which only benefited Magiclysm, but slowed down everyone
+* Cache list of all vehicles on map, since getting it is slow in 3D mode
 
 Other:
 * UnDeadPeople tileset included
