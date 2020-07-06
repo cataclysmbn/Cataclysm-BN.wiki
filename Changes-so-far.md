@@ -1,6 +1,7 @@
 Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
 Gameplay:
+* Victory condition: reach overmap (0,0), find central lab, reach bottom, then either sacrifice own life or put in a mininuke
 * Removed food freezing/heating/mushy mechanics, rot still affected by temperature
 * Remove obesity mechanics and most of stomach mechanics
 * Removed animal waste product mechanics
