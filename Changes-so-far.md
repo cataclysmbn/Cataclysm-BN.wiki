@@ -11,6 +11,7 @@ Gameplay:
 * Crafting in progress displays time left and crafting modifiers
 * Bows buffed
 * Crossbows buffed, easier to craft
+* Butchery uses tools in crafting radius, warns about problems
 
 Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
