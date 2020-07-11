@@ -7,11 +7,16 @@ Gameplay:
 * Removed animal waste product mechanics
 * Removed random cold and flu
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
-* Crafting defaults to in inventory/on the ground, best workbench in radius is used anyway
-* Crafting in progress displays time left and crafting modifiers
 * Bows buffed
 * Crossbows buffed, easier to craft
+
+
+Quality of life:
+* Crafting defaults to in inventory/on the ground, best workbench in radius is used anyway
+* Crafting in progress displays time left and crafting modifiers
 * Butchery uses tools in crafting radius, warns about problems
+* Unloading no longer moves the item to inventory if it wasn't there before
+
 
 Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
