@@ -9,6 +9,7 @@ Gameplay:
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
 * Bows buffed
 * Crossbows buffed, easier to craft
+* Buffed drugs roughly back to their pre-nerf stats
 
 
 Quality of life:
