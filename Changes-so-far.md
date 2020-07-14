@@ -10,6 +10,7 @@ Gameplay:
 * Bows buffed
 * Crossbows buffed, easier to craft
 * Buffed drugs roughly back to their pre-nerf stats
+* Grab and pain penalties stack less
 
 
 Quality of life:
