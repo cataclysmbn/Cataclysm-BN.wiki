@@ -11,6 +11,10 @@ Gameplay:
 * Crossbows buffed, easier to craft
 * Buffed drugs roughly back to their pre-nerf stats
 * Grab and pain penalties stack less
+* Physically damaging a grabbing enemy will often break the grab (100% chance for hits taking at least 10% of max hp)
+* Grabs don't affect blocking and affect dodging much less
+* AoE attacks (from axes, spears and lajatangs) lose their requirements
+* Winded condition removed
 
 
 Quality of life:
@@ -18,6 +22,7 @@ Quality of life:
 * Crafting in progress displays time left and crafting modifiers
 * Butchery uses tools in crafting radius, warns about problems
 * Unloading no longer moves the item to inventory if it wasn't there before
+* Can move items up and down z-levels in AIM
 
 
 Performance:
