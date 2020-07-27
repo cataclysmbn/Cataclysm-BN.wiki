@@ -23,6 +23,7 @@ Quality of life:
 * Butchery uses tools in crafting radius, warns about problems
 * Unloading no longer moves the item to inventory if it wasn't there before
 * Can move items up and down z-levels in AIM
+* Target list (during shooting and reach attacks) allows shooting through windows and above vehicles (from a turret)
 
 
 Performance:
