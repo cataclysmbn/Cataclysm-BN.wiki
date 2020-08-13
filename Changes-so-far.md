@@ -15,6 +15,7 @@ Gameplay:
 * Grabs don't affect blocking and affect dodging much less
 * AoE attacks (from axes, spears and lajatangs) lose their requirements
 * Winded condition removed
+* (Currently heavily WIP) Electric grid system, without use of vehicles
 
 
 Quality of life:
