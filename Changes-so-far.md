@@ -15,6 +15,7 @@ Gameplay:
 * Grabs don't affect blocking and affect dodging much less
 * AoE attacks (from axes, spears and lajatangs) lose their requirements
 * Winded condition removed
+* Explosives rebalanced: lower ranges, blast damage rounded to 100%/50%/0%, shrapnel hits exactly once for damage not dependent on distance
 * (Currently heavily WIP) Electric grid system, without use of vehicles
 
 
