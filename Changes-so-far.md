@@ -39,3 +39,4 @@ Performance:
 
 Other:
 * UnDeadPeople tileset included
+* Restored atomic cars
