@@ -30,6 +30,9 @@ Quality of life:
 * Sight range of at least 1 tile is guaranteed when not blind
 
 
+New content:
+* Medical zombie tree, focused on debuffing
+
 Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
 * Option to disable event bus system (in Debug tab) - removes one big cycle hog, but also achievements and statistics
