@@ -16,6 +16,7 @@ Gameplay:
 * AoE attacks (from axes, spears and lajatangs) lose their requirements
 * Winded condition removed
 * Explosives rebalanced: lower ranges, blast damage rounded to 100%/50%/0%, shrapnel hits exactly once for damage not dependent on distance
+* Trait costs rebalanced, combat mutations (armor, claws) improved, some "free points" traits removed
 * (Currently heavily WIP) Electric grid system, without use of vehicles
 
 
