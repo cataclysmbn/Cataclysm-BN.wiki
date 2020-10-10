@@ -29,6 +29,7 @@ Quality of life:
 * Can move items up and down z-levels in AIM
 * Target list (during shooting and reach attacks) allows shooting through windows and above vehicles (from a turret)
 * Sight range of at least 1 tile is guaranteed when not blind
+* Tile memory configurable (in Options->Debug). Mutation and bionics no longer affect it. By default, it's ~1000 overmap tiles.
 
 
 New content:
