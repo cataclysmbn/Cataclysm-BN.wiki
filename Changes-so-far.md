@@ -17,6 +17,7 @@ Gameplay:
 * Winded condition removed
 * Explosives rebalanced: lower ranges, blast damage rounded to 100%/50%/0%, shrapnel hits exactly once for damage not dependent on distance
 * Trait costs rebalanced, combat mutations (armor, claws) improved, some "free points" traits removed
+* Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
 * (Currently heavily WIP) Electric grid system, without use of vehicles
 
 
