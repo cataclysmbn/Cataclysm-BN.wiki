@@ -4,7 +4,7 @@ So you'd like to start making code changes and pull requests on this repository.
 
 One important thing to note is that the "experimental" branch of this repository is actually where the changes occur. The master branch of this repo simply tracks upstream. 
 
-1. Fork this repository. Due to how Github works you must not have an existing fork of the upstream repo (I.E. CleverRaven/Cataclysm-DDA).
+1. Fork this repository. Due to how Github works you must not have an existing fork of the upstream repo (I.E. https://github.com/cataclysmbnteam/Cataclysm-BN/).
 2. Create a branch on your fork. 
 ```
 git checkout -b $branch_name
