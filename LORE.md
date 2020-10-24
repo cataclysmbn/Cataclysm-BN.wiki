@@ -184,6 +184,8 @@ There is more than one subprime plane. The Netherum comes from a more distant pl
 
 The triffids have a strict hive like hierarchy composed of dozens if not hundreds of organisms. Each individual organism was tweaked  to a specialized task due evolution process from basic form. Despite individual triffid creatures relying on very basic instincts, overall triffid collective acts very efficiently and appears intelligent.
 
+# Notes
+
 ### Note #356-92-XE
 Earlier conjecture that revivification occurred only in humans was premature. Thanks to the discover of the substances ability to revivify large canines, the properties of XE-037 in mammalian organisms is now far more clear.
 
@@ -193,8 +195,6 @@ The spread seems to halt at roughly 1% of body mass, though exact numbers are di
 
 The reason why earlier reports confined revivification to humans was that the process requires a critical amount of XE-037 within the body, not as a percent but as pure weight. Around half a pound seems to be enough to insure a post-mortem takeover. Animals small enough that 1% of body mass falls below this threshold thus fail to revivify, and the infection shrinks and then dies several hours after it’s host organism has passed.
 In larger animals, expiration seems to serve only to raise the cap on XE-037 within the body - expiration quickly leads to the XE-037 breaking down many of the now inactive bits of it’s host until it makes up almost 4% of bodymass by weight. At some point towards the end of this process, the host organism revives in the manner we are all, by now, familiar with, seemingly under the full control of the substance.
-
-# Notes
 
 ### Note #376-92-XE
 Infected subjects that sustain extreme trauma before death seem to exhibit lower growth level in internal XE-037, which can be lower than the expected 4%. Revivification of subjects in such cases is slower. This lead to conclusion that XE-037 “prefers” less damaged corpses.  
