@@ -1,4 +1,4 @@
-# Bright Nights LORE
+# Cataclysm: Bright Nights LORE
 Warning, spolers below!
 
 # Timeline
