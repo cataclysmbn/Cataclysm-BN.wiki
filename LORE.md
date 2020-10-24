@@ -1,4 +1,4 @@
-# Bright Night LORE
+# Bright Nights LORE
 Warning, spolers below!
 
 # Timeline
