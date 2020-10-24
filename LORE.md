@@ -1,3 +1,6 @@
+# Bright Night LORE
+Warning, spolers below!
+
 # Timeline
 ### T-6 Years:
 Drones (eyebots) used in police work.
