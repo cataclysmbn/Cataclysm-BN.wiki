@@ -10,6 +10,7 @@ Gameplay:
 * Bows buffed
 * Crossbows buffed, easier to craft
 * Buffed drugs roughly back to their pre-nerf stats
+  * Except meth, this one provides a long term (12h), weak (5 speed, 1 per) buff and prevents sleepiness
 * Grab and pain penalties stack less
 * Physically damaging a grabbing enemy will often break the grab (100% chance for hits taking at least 10% of max hp)
 * Grabs don't affect blocking and affect dodging much less
