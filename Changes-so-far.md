@@ -36,6 +36,7 @@ Quality of life:
 
 New content:
 * Medical zombie tree, focused on debuffing
+* New automated gun turrets replacing CROWS based ones. More balanced and less deadly.
 
 Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
