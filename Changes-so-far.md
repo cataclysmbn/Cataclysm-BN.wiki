@@ -48,3 +48,4 @@ Performance:
 Other:
 * UnDeadPeople tileset included
 * Restored atomic cars
+* Every character/profession can use helicopters
