@@ -20,6 +20,7 @@ Gameplay:
 * Trait costs rebalanced, combat mutations (armor, claws) improved, some "free points" traits removed
 * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
 * (Currently heavily WIP) Electric grid system, without use of vehicles
+* Every character/profession can use helicopters
 
 
 Quality of life:
@@ -48,4 +49,3 @@ Performance:
 Other:
 * UnDeadPeople tileset included
 * Restored atomic cars
-* Every character/profession can use helicopters
