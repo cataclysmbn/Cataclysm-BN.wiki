@@ -49,3 +49,4 @@ Performance:
 Other:
 * UnDeadPeople tileset included
 * Restored atomic cars
+* Restored MBR vests (with some rebalance). ESAPI vest removed
