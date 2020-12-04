@@ -2,7 +2,7 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
 Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
-* Removed food freezing/heating/mushy mechanics, rot still affected by temperature
+* Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Freezers still working as intended and prevent rot
 * Remove obesity mechanics and most of stomach mechanics
 * Removed animal waste product mechanics
 * Removed random cold and flu
