@@ -1,4 +1,4 @@
-# How to work on Coolthulhu/Cataclysm
+# How to work on  cataclysmbnteam/Cataclysm-BN 
 
 So you'd like to start making code changes and pull requests on this repository. 
 
