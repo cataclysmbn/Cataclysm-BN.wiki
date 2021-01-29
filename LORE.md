@@ -1,5 +1,5 @@
 # Cataclysm: Bright Nights LORE
-Warning, spolers below!
+Warning, spoilers below!
 
 # Timeline
 ### T-6 Years:
@@ -83,7 +83,7 @@ DPRK troop movements indicate an imminent attack. Missile launches batter South 
 
 ### T-15 Days:
 XE037 surge occurs. XE037, a kind of sanguine hive mind, is responding to XEDRA’s probes. The surge occurs in all teleportation facilities
-simultaneously. During this event, XE037 contaminates the ground water and establishes “colonies” (slime pits). It is unknown whether Chinese/DPRK facilities experience this surge, as it is unknown whether they posess the equipment to perform transposition experiments.
+simultaneously. During this event, XE037 contaminates the ground water and establishes “colonies” (slime pits). It is unknown whether Chinese/DPRK facilities experience this surge, as it is unknown whether they possess the equipment to perform transposition experiments.
 
 ### T-15 Days to 5 Days:
 The first zombification incidents outside of labs occur. These are sometimes covered up by XEDRA; but often they aren’t even noticed, and the zombie is dismissed as a violent rioter and re-killed.
@@ -171,14 +171,14 @@ The evac shelters were built as part of a government program to help improve bot
 
 Fungals actually play a vital role in the triffid’s ecosystem, and are carried in small amounts on most triffids. It is sometimes used by triffids to prepare an area with rich fungal remains before the triffids move in. However, when it gets out of hand, the triffid’s respond with variants specifically tailored to controlling and eliminating the fungus. The fungus also has an inhibitory effect on the ooze, fighting it for dominance - this is how it can take control of infected organisms, creating giant fungal bugs and fungal zombies. The fungus is mostly unthinking, but quite effective at converting both enemies and the landscape into allies.
 
-The Netherum - whether zombies, flaming eyes, kreks or migo - can best be seen as individual specialized cells in a larger organism, like a human being, sponge or (perhaps the best analogy) a slime mold. The ooze that infects zombies is akin to a kind of netherum stem cell, and can eventually take many forms. Like with stem cells turning into specialized cells, though, more advanced netherum creatures like the Migo no longer have the versatility of the basic slime and are locked into their form.
+The Netherum - whether zombies, flaming eyes, kreks or migo - can best be seen as individual specialized cells in a larger organism, like a human being, sponge or (perhaps the best analogy) a slime mold. The ooze that infects zombies is akin to a kind of netherum stem cell, and can eventually take many forms. As with stem cells turning into specialized cells, though, more advanced netherum creatures like the Migo no longer have the versatility of the basic slime and are locked into their form.
 
 Every basic component of Netherum contains the information for every possible Netherum creature, but, just like with DNA, the information expressed depends on a variety of environmental stimulus - including the proximity of a sufficient amount of nearby Netherum creatures of different types.
-This is not the first time the triffid’s and the Netherum have encountered each other.
+This is not the first time the triffids and the Netherum have encountered each other.
 
 Initially large nether creatures died quite quickly in our world if they stay far from the energies of a portal or other subprime access point. But some of them were able to adapt to our environment to a certain extent and gained the ability to survive far away from portals. Still hostility of Earth 's environment limits the spread of large nether creatures. So far, no reproduction or young versions were observed. But no one knows how long this limitation holds.
 
-On the other hand, the more distributed version of the netherum has quickly found it’s niche living within the bodies of large native organisms, improving their odds of success in multiple passive ways, and taking full control if the organisms life ceases to restart the organism’s basic functions under the Netherum’s control. With a protective fleshy or carapacian shield between it and the environment, the Netherum is able to comfortably persist in our world far from the portals.
+On the other hand, the more distributed version of the netherum has quickly found its niche living within the bodies of large native organisms, improving their odds of success in multiple passive ways, and taking full control if the organisms life ceases to restart the organism’s basic functions under the Netherum’s control. With a protective fleshy or carapacian shield between it and the environment, the Netherum is able to comfortably persist in our world far from the portals.
 
 There is more than one subprime plane. The Netherum comes from a more distant plane than the triffids and fungals, and is part of why the triffids and fungals can survive in our reality more reliably than the Netherum.
 
@@ -194,12 +194,12 @@ From what we can tell so far, exposure introduces a persistent, low level infect
 The spread seems to halt at roughly 1% of body mass, though exact numbers are difficult to determine thanks to the risk of mid-autopsy revivification.
 
 The reason why earlier reports confined revivification to humans was that the process requires a critical amount of XE-037 within the body, not as a percent but as pure weight. Around half a pound seems to be enough to insure a post-mortem takeover. Animals small enough that 1% of body mass falls below this threshold thus fail to revivify, and the infection shrinks and then dies several hours after it’s host organism has passed.
-In larger animals, expiration seems to serve only to raise the cap on XE-037 within the body - expiration quickly leads to the XE-037 breaking down many of the now inactive bits of it’s host until it makes up almost 4% of bodymass by weight. At some point towards the end of this process, the host organism revives in the manner we are all, by now, familiar with, seemingly under the full control of the substance.
+In larger animals, expiration seems to serve only to raise the cap on XE-037 within the body - expiration quickly leads to the XE-037 breaking down many of the now inactive bits of it’s host until it makes up almost 4% of body mass. At some point towards the end of this process, the host organism revives in the manner we are all, by now, familiar with, seemingly under the full control of the substance.
 
 ### Note #376-92-XE
-Infected subjects that sustain extreme trauma before death seem to exhibit lower growth level in internal XE-037, which can be lower than the expected 4%. Revivification of subjects in such cases is slower. This lead to conclusion that XE-037 “prefers” less damaged corpses.  
+Infected subjects that sustain extreme trauma before death seem to exhibit lower growth level in internal XE-037, which can be lower than the expected 4%. Revivification of subjects in such cases is slower. This lead to the conclusion that XE-037 “prefers” less damaged corpses.  
 Additionally, damage beyond a certain threshold, such as the removal of several internal organs, quartering the corpse, or exposure to high explosive or heat, seems to overwhelm the XE-037 infection, causing the same dwindling and death behaviour seen in smaller organisms.
 
 ### Note #377-92-XE
-Obsevations that high-trauma revivification subjects are not noticeably different from low-trauma subjects have proven to be premature. The 93-XE series of studies has been designated for consolidating existing data and performing additional research after the labs have been repaired and personnel replaced.
+Observations that high-trauma revivification subjects are not noticeably different from low-trauma subjects have proven to be premature. The 93-XE series of studies has been designated for consolidating existing data and performing additional research after the labs have been repaired and personnel replaced.
 
