@@ -30,7 +30,7 @@ Quality of life:
 * Crafting in progress displays time left and crafting modifiers
 * Butchery uses tools in crafting radius, warns about problems
 * Unloading no longer moves the item to inventory if it wasn't there before
-* Can move items up and down z-levels in AIM
+* Can move items up and down z-levels in AIM (Advanced Inventroy Managment)
 * Target list (during shooting and reach attacks) allows shooting through windows and above vehicles (from a turret)
 * Sight range of at least 1 tile is guaranteed when not blind
 * Tile memory does not decay
