@@ -22,7 +22,7 @@ Gameplay:
 * (Currently heavily WIP) Electric grid system, without use of vehicles
 * Every character/profession can use helicopters
 * Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
-* CBM instllation is now guranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition.
+* CBM installation is now guranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition.
 
 
 Quality of life:
