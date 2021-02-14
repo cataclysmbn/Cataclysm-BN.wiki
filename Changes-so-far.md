@@ -21,7 +21,8 @@ Gameplay:
 * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
 * (Currently heavily WIP) Electric grid system, without use of vehicles
 * Every character/profession can use helicopters
-* Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones.
+* Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
+* CBM instllation is now guranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition.
 
 
 Quality of life:
