@@ -20,7 +20,7 @@ git checkout upload && git pull
 
 Assuming you have a directory with DDA named `Cataclysm-DDA`, open a terminal there.
 
-Add the remote upstream branch for BN. Let's name the branch `bn` (doesn't need to be `bn`):
+Add the remote tracking branch for BN. Let's name the branch `bn` (doesn't need to be `bn`):
 ```
 git remote add bn https://github.com/cataclysmbnteam/Cataclysm-BN.git
 ```
@@ -30,8 +30,8 @@ To download the contents of the new branch, it has to be fetched:
 git fetch bn
 ```
 
-This downloads all the content from the remote branch. It shouldn't take very long, because it doesn't download the things common to both repos.
-Once fetched, you can `merge`, `pull`, `checkout` etc. the branches, but you have to prepend them with `bn/`, for example `bn/upload`. It's useful to have a local branch pointing to the remote:
+This downloads all the content from the remote tracking branch. It shouldn't take very long, because it doesn't download the things common to both repos.
+Once fetched, you can `merge`, `pull`, `checkout` etc. the branches on the remote, but you have to prepend them with `bn/`, for example `bn/upload`. It's useful to have a local branch pointing to the remote tracking one:
 
 ```
 git checkout -b upload bn/upload
