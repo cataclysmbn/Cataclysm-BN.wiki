@@ -16,3 +16,5 @@ Find a way to stop the Cataclysm... or become one of its strongest monsters.
 ## [LORE](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/LORE)
 
 ## [Want to help?](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Want-to-help%3F)
+
+## [Working with both BN and DDA in git](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Working-with-both-BN-and-DDA-in-git)
