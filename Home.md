@@ -13,6 +13,8 @@ Find a way to stop the Cataclysm... or become one of its strongest monsters.
 
 ## [Development Getting Started](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Development---Getting-Started)
 
+## [Electric grids](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids)
+
 ## [LORE](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/LORE)
 
 ## [Want to help?](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Want-to-help%3F)
