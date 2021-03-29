@@ -2,6 +2,7 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
 Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
+* (Currently WIP, but already functional) Electric grid system, without use of vehicles
 * Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Freezers still working as intended and prevent rot
 * Remove obesity mechanics and most of stomach mechanics
 * Removed animal waste product mechanics
@@ -19,7 +20,6 @@ Gameplay:
 * Explosives rebalanced: lower ranges, blast damage rounded to 100%/50%/0%, shrapnel hits exactly once for damage not dependent on distance
 * Trait costs rebalanced, combat mutations (armor, claws) improved, some "free points" traits removed
 * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
-* (Currently heavily WIP) Electric grid system, without use of vehicles
 * Every character/profession can use helicopters
 * Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
 * CBM installation is now guranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition. CBM unistallation still can fail completely. Autodoc can't intantly kill player due operation failure- instead of doing fatal damage player will be infected. Damage to player body during operation failures now affected by bionic difficulty.
