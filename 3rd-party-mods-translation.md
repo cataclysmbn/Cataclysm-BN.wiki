@@ -1,3 +1,5 @@
+PR for reference:
+https://github.com/cataclysmbnteam/Cataclysm-BN/pull/505
 Here is simplified steps that most of the modders will be able to follow, this one is for Windows:
 
 1. Install PoEdit
