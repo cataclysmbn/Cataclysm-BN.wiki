@@ -16,5 +16,7 @@ python dedup_pot_file.py "%cd%\lang\extracted_strings.pot"
 
 7. the .bat file could be distributed along the scripts too, if it's applicable; in that case step 4 should include that file as well, and step 5 will be obsolete.
 
+For further details look into: 
+https://github.com/cataclysmbnteam/Cataclysm-BN/blob/upload/doc/TRANSLATING_MODS.md
 PR for reference:
 https://github.com/cataclysmbnteam/Cataclysm-BN/pull/505
