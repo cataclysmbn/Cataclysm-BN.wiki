@@ -1,5 +1,3 @@
-PR for reference:
-https://github.com/cataclysmbnteam/Cataclysm-BN/pull/505
 Here is simplified steps that most of the modders will be able to follow, this one is for Windows:
 
 1. Install PoEdit
@@ -17,3 +15,6 @@ python dedup_pot_file.py "%cd%\lang\extracted_strings.pot"
 [Poedit instructions here, there are simple enough already]
 
 7. the .bat file could be distributed along the scripts too, if it's applicable; in that case step 4 should include that file as well, and step 5 will be obsolete.
+
+PR for reference:
+https://github.com/cataclysmbnteam/Cataclysm-BN/pull/505
