@@ -49,6 +49,7 @@ Performance:
 * Cache list of all vehicles on map, since getting it is slow in 3D mode
 
 Other:
+* 3rd party mods translation support
 * UnDeadPeople tileset included
 * Restored atomic cars
 * Restored MBR vests (with some rebalance). ESAPI vest removed
