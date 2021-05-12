@@ -20,3 +20,4 @@ For further details look into:
 https://github.com/cataclysmbnteam/Cataclysm-BN/blob/upload/doc/TRANSLATING_MODS.md
 PR for reference:
 https://github.com/cataclysmbnteam/Cataclysm-BN/pull/505
+Example of the mod translation: https://github.com/Kenan2000/Bright-Nights-Kenan-Mod-Pack/pull/36
