@@ -88,9 +88,6 @@ simultaneously. During this event, XE037 contaminates the ground water and estab
 ### T-15 Days to 5 Days:
 The first zombification incidents outside of labs occur. These are sometimes covered up by XEDRA; but often they aren’t even noticed, and the zombie is dismissed as a violent rioter and re-killed.
 
-### T-5 Days:
-Merging of XE037 and plant life results in colonies of triffids. These are largely undetected, as they start deep underground as a triffid heart.
-
 ### T-3 Days:
 Merging of XE037 and insect life occurs, resulting in rapid transformations.
 
