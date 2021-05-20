@@ -2,26 +2,41 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
 Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
-* (Currently WIP, but already functional) Electric grid system, without use of vehicles
+* (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
 * Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Note that freezers still working as intended and prevent rot and fires make your warm - removal affects food statuses mechanics but does not remove temperature calculation completely
-* Remove obesity mechanics and most of stomach mechanics
+* Food:
+  * Remove obesity mechanics and most of stomach mechanics
+  * Starvation death now takes a week from fully fed
+  * Removed slower hunger/thirst during sleep
 * Removed animal waste product mechanics
 * Removed random cold and flu
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
-* Bows buffed
-* Crossbows buffed, easier to craft
+* Ranged in general:
+  * Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
+  * Headshots downgraded to crits with 150% damage (from >200%), grazing shots upgraded to 50% (was 0%-25%)
+* Bows and crossbows:
+  * Stats buffed (crossbows much more than bows)
+  * Crossbows easier to craft
+  * Removed special cases dependent on target hp
 * Buffed drugs roughly back to their pre-nerf stats
   * Except meth, this one provides a long term (12h), weak (5 speed, 1 per) buff and prevents sleepiness
-* Grab and pain penalties stack less
-* Physically damaging a grabbing enemy will often break the grab (100% chance for hits taking at least 10% of max hp)
-* Grabs don't affect blocking and affect dodging much less
+* Grabs:
+  * Grab and pain penalties stack less
+  * Physically damaging a grabbing enemy will often break the grab (100% chance for hits taking at least 10% of max hp)
+  * Grabs don't affect blocking and affect dodging much less
+  * Grab attacks are faster and followed up by a free regular attack on hit
 * AoE attacks (from axes, spears and lajatangs) lose their requirements
 * Winded condition removed
 * Explosives rebalanced: lower ranges, blast damage rounded to 100%/50%/0%, shrapnel hits exactly once for damage not dependent on distance
-* Trait costs rebalanced, combat mutations (armor, claws) improved, some "free points" traits removed
-* Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
+* Mutations:
+  * Trait costs rebalanced to reflect their actual impact better
+  * Combat mutations (armor, claws) improved
+  * Some "free points" traits removed from character generation (heavy sleeper, bad liar etc.)
+  * Undirected mutations happen in bulk, their number based on time since last mutation.
+  * Mutations tend towards "somewhat better than at start" point-wise, to compensate for the fact that most bad mutations are more bad than most good mutations are good
+  * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
 * Every character/profession can use helicopters
-* Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
+  * It is possible to build helicopters, if you scavenge the blades from existing one
 * CBM installation is now guaranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure- instead of doing fatal damage player will be infected. Damage to player body during operation failures now affected by bionic difficulty.
 
 
@@ -35,11 +50,12 @@ Quality of life:
 * Target list (during shooting and reach attacks) allows shooting through windows and above vehicles (from a turret)
 * Sight range of at least 1 tile is guaranteed when not blind
 * Tile memory does not decay
+* Added accurate firearm dispersion/recoil stats that include all the modifiers (from skill, bionics, encumbrance and so on)
 
 
 New content:
 * Medical zombie tree, focused on debuffing
-* New automated gun turrets replacing CROWS based ones. More balanced and less deadly
+* New automated gun turrets replacing CROWS based ones. Less deadly, but don't drop tons of valuable rifle ammo.
 
 Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
