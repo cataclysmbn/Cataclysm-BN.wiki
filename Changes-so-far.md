@@ -38,6 +38,7 @@ Gameplay:
 * Every character/profession can use helicopters
   * It is possible to build helicopters, if you scavenge the blades from existing one
 * CBM installation is now guaranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure- instead of doing fatal damage player will be infected. Damage to player body during operation failures now affected by bionic difficulty.
+* Turrets return fire against silent attackers, but not against attackers outside range. Also respects turrets' stats and skills better
 
 
 Quality of life:
