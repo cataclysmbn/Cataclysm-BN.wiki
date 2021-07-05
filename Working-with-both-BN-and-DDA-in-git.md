@@ -13,32 +13,32 @@ git checkout upload && git pull
 
 ## Setting up
 
-Assuming you have a directory with DDA named `Cataclysm-DDA`, open a terminal there.
+Assuming you have a directory with BN named `Cataclysm-BN`, open a terminal there.
 
-Add the remote tracking branch for BN. Let's name the branch `bn` (doesn't need to be `bn`):
+Add the remote tracking branch for DDA. Let's name the branch `dda` (doesn't need to be `dda`):
 ```
-git remote add bn https://github.com/cataclysmbnteam/Cataclysm-BN.git
+git remote add dda https://github.com/CleverRaven/Cataclysm-DDA
 ```
 
 To download the contents of the new branch, it has to be fetched:
 ```
-git fetch bn
+git fetch dda
 ```
 
 This downloads all the content from the remote tracking branch. It shouldn't take very long, because it doesn't download the things common to both repos.
-Once fetched, you can `merge`, `pull`, `checkout` etc. the branches on the remote, but you have to prepend them with `bn/`, for example `bn/upload`. It's useful to have a local branch pointing to the remote tracking one:
+Once fetched, you can `merge`, `pull`, `checkout` etc. the branches on the remote, but you have to prepend them with `dda/`, for example `dda/master`. It's useful to have a local branch pointing to the remote tracking one:
 
 ```
-git checkout -b upload bn/upload
+git checkout -b ddamaster dda/master
 ```
 
-This creates an `upload` branch, which is basically BN's `master` branch.
+This creates an `ddamaster ` branch, which is basically DDA's `master` branch.
 
 ## Updating
 
 The simplest way is:
 ```
-git checkout upload
+git checkout ddamaster 
 git pull
 ```
 
@@ -48,7 +48,7 @@ git checkout -b temp-branch-name
 ```
 And reset the upload branch to the remote:
 ```
-git branch -f upload bn/upload
+git branch -f upload ddamaster/upload
 ```
 
 ## Contributing
