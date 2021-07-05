@@ -32,7 +32,7 @@ Once fetched, you can `merge`, `pull`, `checkout` etc. the branches on the remot
 git checkout -b ddamaster dda/master
 ```
 
-This creates an `ddamaster` branch, which is basically DDA's `master` branch.
+This creates an `ddamaster` branch, which is basically DDA's `master` branch. You can take other name instead of `ddamaster`.
 
 ## Updating
 
