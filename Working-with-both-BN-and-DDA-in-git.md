@@ -5,7 +5,7 @@ Sometimes you may need to port some changes from DDA. It could be done via addin
 ```
 git remote add dda ttps://github.com/CleverRaven/Cataclysm-DDA
 git fetch dda
-git checkout -b ddamaster dda/umaster
+git checkout -b ddamaster dda/master
 git checkout ddamaster && git pull
 ```
 
