@@ -1,3 +1,5 @@
+# OUTDATED. IT IS NOT NEEDED ANYMORE. JUST DO WORK AS USUAL
+
 Github doesn't allow one account to have a repository with two forks with the same ancestor. Internally, they are essentially just two branches of the same repository.
 
 The correct way to work around this is to have two remote upstream branches: one for the fork, the other for the base.
