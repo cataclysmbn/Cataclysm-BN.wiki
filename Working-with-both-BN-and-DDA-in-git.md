@@ -1,11 +1,4 @@
-# OUTDATED. IT IS NOT NEEDED ANYMORE. JUST DO WORK AS USUAL
-
-Github doesn't allow one account to have a repository with two forks with the same ancestor. Internally, they are essentially just two branches of the same repository.
-
-The correct way to work around this is to have two remote upstream branches: one for the fork, the other for the base.
-The branches started on BN should be PRed to BN repo and the ones started on DDA should be PRed to DDA. Porting changes is described in the [Porting](#Porting) section.
-
-For now, this guide is only for console git. For Visual Studio, GUI git etc., searching for "visual studio git adding upstream branch" or similar should be enough.
+Sometimes you may need to port some changes from DDA. It could be done via adding remote and cherry-picking.
 
 # tl;dr version
 
