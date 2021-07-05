@@ -32,7 +32,7 @@ Once fetched, you can `merge`, `pull`, `checkout` etc. the branches on the remot
 git checkout -b ddamaster dda/master
 ```
 
-This creates an `ddamaster ` branch, which is basically DDA's `master` branch.
+This creates an `ddamaster` branch, which is basically DDA's `master` branch.
 
 ## Updating
 
@@ -48,7 +48,7 @@ git checkout -b temp-branch-name
 ```
 And reset the upload branch to the remote:
 ```
-git branch -f upload ddamaster/upload
+git branch -f ddamaster dda/master
 ```
 
 ## Contributing
