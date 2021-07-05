@@ -3,10 +3,10 @@ Sometimes you may need to port some changes from DDA. It could be done via addin
 # tl;dr version
 
 ```
-git remote add bn https://github.com/cataclysmbnteam/Cataclysm-BN.git
-git fetch bn
-git checkout -b upload bn/upload
-git checkout upload && git pull
+git remote add dda ttps://github.com/CleverRaven/Cataclysm-DDA
+git fetch dda
+git checkout -b ddamaster dda/umaster
+git checkout ddamaster && git pull
 ```
 
 # Explained version
