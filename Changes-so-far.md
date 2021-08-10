@@ -70,3 +70,4 @@ Other:
 * UnDeadPeople tileset included
 * Restored atomic cars
 * Restored MBR vests (with some rebalance). ESAPI vest removed
+* Hundreds of bugfixes and small changes ported from newer versions of DDA
