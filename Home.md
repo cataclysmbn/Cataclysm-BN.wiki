@@ -21,3 +21,5 @@ Find a way to stop the Cataclysm... or become one of its strongest monsters.
 ## [Want to help?](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Want-to-help%3F)
 
 ## [Working with both BN and DDA in git](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Working-with-both-BN-and-DDA-in-git)
+
+## [Failed to create glyph error](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Failed-to-create-glyph-error)
