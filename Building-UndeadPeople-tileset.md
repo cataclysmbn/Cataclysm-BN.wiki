@@ -30,6 +30,3 @@ It will take some time
 ![screenshot 2021-09-13 005](https://user-images.githubusercontent.com/17512620/133094858-e123f137-a8e9-4d69-bae4-d28c065d9a81.png)
 
 And here is packed tileset.
-
-
-Feel free to ask if you do not understand something.
