@@ -39,6 +39,7 @@ Gameplay:
   * It is possible to build helicopters, if you scavenge the blades from existing one
 * CBM installation is now guaranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure- instead of doing fatal damage player will be infected. Damage to player body during operation failures now affected by bionic difficulty.
 * Turrets return fire against silent attackers, but not against attackers outside range. Also respects turrets' stats and skills better
+* Surgery trains first aid, scaling with target size and number of possible bionics.
 
 
 Quality of life:
@@ -46,6 +47,7 @@ Quality of life:
 * Can read items on the floor, in vehicles etc. Reading doesn't automatically pick up books, but leaves them on the spot.
 * Crafting in progress displays time left and crafting modifiers
 * Butchery uses tools in crafting radius, warns about problems
+* Deployable butchery furniture doesn't require deployment, works in item form
 * Unloading no longer moves the item to inventory if it wasn't there before
 * Can move items up and down z-levels in AIM (Advanced Inventory Management)
 * Target list (during shooting and reach attacks) allows shooting through windows and above vehicles (from a turret)
@@ -57,6 +59,7 @@ Quality of life:
 New content:
 * Medical zombie tree, focused on debuffing
 * New automated gun turrets replacing CROWS based ones. Less deadly, but don't drop tons of valuable rifle ammo.
+* Bionic scanner, to detect which corpses are worth cutting up
 
 Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
