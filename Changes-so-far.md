@@ -35,8 +35,11 @@ Gameplay:
   * Undirected mutations happen in bulk, their number based on time since last mutation.
   * Mutations tend towards "somewhat better than at start" point-wise, to compensate for the fact that most bad mutations are more bad than most good mutations are good
   * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
-* Every character/profession can use helicopters
+* Reworked helicopters
+  *  Every character/profession can use helicopters 
   * It is possible to build helicopters, if you scavenge the blades from existing one
+  * Reduced helicopters fuel consumption to allow fly for ingame hours
+  * Rotor no longer easily breaking.
 * CBM installation is now guaranteed, but after that failure effects still may appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure- instead of doing fatal damage player will be infected. Damage to player body during operation failures now affected by bionic difficulty.
 * Turrets return fire against silent attackers, but not against attackers outside range. Also respects turrets' stats and skills better
 * Surgery trains first aid, scaling with target size and number of possible bionics.
