@@ -3,6 +3,7 @@ Warning, spoilers below!
 
 # Universe and dimensions
 Bright Night has a single, linear timeline in a single universe, just with multiple "dimensions", only one of which will have Earth in it.
+Yet, there are clear time travel case with "Challenge - Medieval Peasant". Consider this as unknown anomaly.
 
 # Timeline
 ### T-6 Years:
