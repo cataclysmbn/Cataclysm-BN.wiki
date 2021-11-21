@@ -1,9 +1,9 @@
 > 
 > 
 > How do I set up compose.py and properly use unpacked?
-
-1) https://www.python.org/downloads/ . Use latest version. Make sure to check "Add Python to PATH" in installer settings.
-2)  Install Libvips. Download it here: https://github.com/libvips/build-win64-mxe/releases . Grab vips-dev-w64-all-8.11.3.zip (or different version of it).
+1) Fork repository https://github.com/Firestorm01X2/UndeadPeopleUnpacked . It contains unpacked tileset.
+2) https://www.python.org/downloads/ . Use latest version. Make sure to check "Add Python to PATH" in installer settings.
+3)  Install Libvips. Download it here: https://github.com/libvips/build-win64-mxe/releases . Grab vips-dev-w64-all-8.11.3.zip (or different version of it).
 Extract it to some directory (For example C:\vips) and add C:\vips\bin to Windows PATH.
 Instruction on how to add things to path look here: https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/
 (I am using different directory for Libvips)
@@ -12,7 +12,7 @@ Instruction on how to add things to path look here: https://www.architectryan.co
 
 
 
-3) Install pyvips. To do it just  write in your console: 
+4) Install pyvips. To do it just  write in your console: 
 pip install pyvips
 ![screenshot 2021-09-13 003](https://user-images.githubusercontent.com/17512620/133094097-04750819-c729-473c-a1c9-f87b00e5bf9c.png)
 
