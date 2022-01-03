@@ -56,7 +56,7 @@ Add your coordinate in this place.
 If your home is at 0'113, 2'56, then your overmap file is o.0.2 and your coordinate to add is [113,56,0] (or your z-coordinate)
 To connect different floors, add coordinate as like this:
 ```
-    "electric_grid_connections":[[[113,56,0],[0,0,1]], [[113,56,1],[0,0,-1]]... ... ... ]}
+    "electric_grid_connections":[[[113,56,0],[0,0,1]],[[113,56,1],[0,0,-1]]... ... ... ]}
 ```
 [0,0,1] means this coordinate shares electricity with upper stair, and [0,0,-1] means the opposite one.
-If your house is so huge like an office tower or city hall, [0,1,0] or [1,0,0] will also work.
+If your house is so huge like an office tower or city hall, [0,1,0] or [1,0,0] will also work. It's actually how the large building's electric grid works.
