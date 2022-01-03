@@ -43,3 +43,20 @@ And the oven furniture uses it as:
     "crafting_pseudo_item": "fake_oven"
 ```
 Currently, the grid can only power fake items used as a part of a furniture.
+
+# Manually Adding Grids
+
+If you build a new house, you'll find the new house doesn't have any electric grid.
+To use electric grid in your new house, you should get and edit the overmap file, which is stored in your game's save folder. It's name is o.0.1 or similar.
+What you need is:
+```
+    "electric_grid_connections":[[[0,0,0]], ... ... ... ]}
+```
+Add your coordinate in this place.
+If your home is at 0'113, 2'56, then your overmap file is o.0.2 and your coordinate to add is [113,56,0] (or your z-coordinate)
+To connect different floors, add coordinate as like this:
+```
+    "electric_grid_connections":[[[113,56,0],[0,0,1]], [[113,56,1],[0,0,-1]]... ... ... ]}
+```
+[0,0,1] means this coordinate shares electricity with upper stair, and [0,0,-1] means the opposite one.
+If your house is so huge like an office tower or city hall, [0,1,0] or [1,0,0] will also work.
