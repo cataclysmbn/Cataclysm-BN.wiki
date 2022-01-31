@@ -6,6 +6,7 @@ Currently, only the following furniture interacts with an electric grid:
 * Mounted solar panel (like one on top of Evac Center) produces energy
 * Mounted battery stores energy. When examining it, you receive information about power in a given battery and in the whole grid.
 * Battery charger works like vehicle battery charger/recharging station. Place rechargeable batteries or items containing them into the recharger and power will be drained from mounted batteries to recharge those.
+* You can use voltmeter to tell electric grid connections and amount of energy stored.
 * Ovens work like hotplates, but with charges equal to charges of the grid
 * Jumper cable connector connects a vehicle to an electric grid. To use, connect the jumper cable to the vehicle and then to the connector. Once connected, the vehicle and the grid will share power for most purposes, but will usually charge/discharge their own batteries before sending them through the connector
 * Electric Kiln
