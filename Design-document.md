@@ -1,4 +1,4 @@
-Design document TODO
+Design document IN-Progress
 
 One of the primary priorities of Cataclysm Bright Nights is fun.
 
