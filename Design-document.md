@@ -1,5 +1,10 @@
 Design document IN-Progress
 
+See [Game Balance ](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Game-Balance)
+and [Lore](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/LORE)
+for more detailed discussion coresponding to particular elements of the CDDA design document.
+This document covers the core philosphy of CBN.
+
 One of the primary priorities of Cataclysm Bright Nights is fun.
 
 Gameplay is more important than realism.
