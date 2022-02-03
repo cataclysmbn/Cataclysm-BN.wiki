@@ -19,7 +19,7 @@ There are six principles applied for content created or ported from CDDA:
 
 1. Things that are useless should be either made useful or removed.
 
-2. Weird/wonky mechanics should be either reworked or removed.
+2. Weird/wonky mechanics should be either reworked or removed. If there is value in retaining them, they should be clearly communicated to the player through UI.
 
 3. Each mechanic/item/monster/etc. should fill its own niche or have its own purpose, e.g. there shouldn't be many different effects that penalize the character in the same way, or a dozen of guns that differ only in name and +1 to damage value. If such variety is desired, it should be relegated to mods.
 
