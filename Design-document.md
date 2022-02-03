@@ -5,18 +5,15 @@ One of the primary priorities of Cataclysm Bright Nights is fun.
 Gameplay is more important than realism.
 
 Realism isn't inherently wrong. But it often comes at the expense of the new player experience.
-So the fundamentals of Game design are a priority for Cataclysm Bright Nights.
+So the fundamentals of Game Design are a priority for Cataclysm Bright Nights.
 
 Depth is preferable to complexity. But complexity is valuable as long as it isn't overwhelming. See porting principles 3 and 5. Complexity generally becomes overwhelming when there are two many things to track at the same time to be able to tell what is important. So then you have to put in more work than you want to, to understand and filter the information down to what matters. 
 
-Generally a cap should be set for how many things are displayed or being dealt with simultaneously.
+Generally a cap should be set for how many things are displayed or being dealt with simultaneously. 
 
 Complexity can be managed:
--By having the most important info visible at a glance.
--Making the most important menus more apparent and accessible.
-
-
- 
+- By having the most important info visible at a glance.
+- Making the most important menus more apparent and accessible.
 
 There are six principles applied for content created or ported from CDDA:
 
@@ -36,7 +33,9 @@ Tying the priorities to reasons:
 1. useless things only serve to clutter interfaces and item lists. increasing complexity for little value. Often strategically removing things can add more value than an addition.
 2. weirdness is a sign that things are unintuitive. Somethings benefit from not being obvious. But things that are too far from people's expectations break the suspension of disbelief and require people to remember more disconnected elements. 
 3. This is sort of an expansion of 1. Adding things that have a distinct purpose for existing adds more interactions.
-Things that have some flexibility are particularly valuable. But the purpose makes new items add more depth than an item which is a slight variant. slight variants  
+Things that have some flexibility are particularly valuable. But the purpose makes new items add more depth than an item which is a slight variant. slight variants.
+4. Sorting through complexity in menus isn't fun. menus are only fun when there are meaningful choices or tradeoffs being made there. (I.E. what to equip, what to carry, what to loot first, etc.)
+5. and 6. are kind of common sense applications of prioritizing gameplay. Although, 6. is a minor aspect CDDA tries but often fails to apply.
 
 Depth:
 Depth occurs primarily from interactions between mechanics and different elements of the game.
