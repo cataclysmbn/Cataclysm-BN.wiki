@@ -20,9 +20,11 @@ Complexity can be managed:
 - By having the most important info visible at a glance.
 - Making the most important menus more apparent and accessible.
 
-There are six principles applied for content created or ported from CDDA:
+## General rules
 
-1. Things that are useless should be either made useful or removed.
+There are six principles applied for content in general:
+
+1. Things that are useless should be either made useful or removed. 
 
 2. Weird/wonky mechanics should be either reworked or removed. If there is value in retaining them, they should be clearly communicated to the player through UI.
 
@@ -34,15 +36,25 @@ There are six principles applied for content created or ported from CDDA:
 
 6. Rewards should be proportional to amount of effort spent on achieving them (e.g. weapon with harder craft recipe, or one that requires rarer components, or rarer ammo, should deal more damage).
 
-Tying the priorities to reasons:
+### Reasoning
 1. useless things only serve to clutter interfaces and item lists. increasing complexity for little value. Often strategically removing things can add more value than an addition.
 2. weirdness is a sign that things are unintuitive. Somethings benefit from not being obvious. But things that are too far from people's expectations break the suspension of disbelief and require people to remember more disconnected elements. 
 3. This is sort of an expansion of 1. Adding things that have a distinct purpose for existing adds more interactions.
 Things that have some flexibility are particularly valuable. But the purpose makes new items add more depth than an item which is a slight variant. slight variants.
 4. Sorting through complexity in menus isn't fun. menus are only fun when there are meaningful choices or tradeoffs being made there. (I.E. what to equip, what to carry, what to loot first, etc.)
-5. and 6. are kind of common sense applications of prioritizing gameplay. Although, 6. is a minor aspect CDDA tries but often fails to apply.
+5. and 6. are kind of common sense applications of prioritizing gameplay.
 
-Depth:
+### Removals and re-adding
+
+Presence or absence of content is often a contentious issue. In cases where it is not obvious:
+* Content should not be kept on the basis of "it can be made good". If it isn't good now, it isn't good. It can be re-added later, when it becomes good.
+* Content should not be re-added on the basis of "it was present before". Re-added content should be treated the same way new content is.
+* Content should not be "spared" from removal by giving it forced updates that still don't make it good enough. It should be treated like new content is.
+* This doesn't cover arguments regarding content being thematic, liked etc., content can still be given extra "points" based on those.
+
+In short, don't ask "why remove it?", ask "why should it be present in the game?".
+
+## Depth
 Depth occurs primarily from interactions between mechanics and different elements of the game.
 For example, a common scenario is:
 
