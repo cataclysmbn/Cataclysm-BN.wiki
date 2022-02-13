@@ -10,6 +10,7 @@ Currently, only the following furniture interacts with an electric grid:
 * Ovens work like hotplates, but with charges equal to charges of the grid
 * Jumper cable connector connects a vehicle to an electric grid. To use, connect the jumper cable to the vehicle and then to the connector. Once connected, the vehicle and the grid will share power for most purposes, but will usually charge/discharge their own batteries before sending them through the connector
 * Fridges
+* Floor lamp
 * Electric Kiln
 * Food Dehydrator
 * Food Processor
