@@ -3,7 +3,7 @@ Electric grids are electric connections within a building, similar to how all pa
 # Features
 
 Currently, only the following furniture interacts with an electric grid:
-* Mounted solar panel (like one on top of Evac Center) produces energy
+* Mounted solar panel (like the one on top of Evac Center) produces energy
 * Mounted battery stores energy. When examining it, you receive information about power in a given battery and in the whole grid.
 * Battery charger works like vehicle battery charger/recharging station. Place rechargeable batteries or items containing them into the recharger and power will be drained from mounted batteries to recharge those.
 * You can use voltmeter to tell electric grid connections and amount of energy stored.
@@ -21,7 +21,7 @@ Currently, only the following furniture interacts with an electric grid:
 
 # Grid size
 
-For purposes of an electric grid, a building is made out of overmap tiles (the tiles you see on the map opened with 'M' key, on local map they are 24x24 tiles). Most city buildings have individual electric grids.
+For the purposes of an electric grid, a building is made out of overmap tiles (the tiles you see on the map opened with 'M' key, on the local map they are 24x24 tiles). Most city buildings have individual electric grids.
 For example, a house with a roof and a basement, with a solar panel on the roof, oven on the floor and a battery in the basement, will allow using the oven with the energy from the battery charged by the panel.
 Overmap tiles without buildings only have grids within their own overmap tile.
 There is currently no way of connecting grids together, other than by use of two connectors, two jumper cables, and a vehicle.
@@ -61,5 +61,5 @@ To connect different floors, add coordinate as like this:
 ```
     "electric_grid_connections":[[[113,56,0],[0,0,1]],[[113,56,1],[0,0,-1]]... ... ... ]}
 ```
-[0,0,1] means this coordinate shares electricity with upper stair, and [0,0,-1] means the opposite one.
-If your house is so huge like an office tower or city hall, [0,1,0] or [1,0,0] will also work. It's actually how the large building's electric grid works.
+[0,0,1] means this coordinate shares electricity with the upper stair, and [0,0,-1] means the opposite one.
+If your house is as big as an office tower or city hall, [0,1,0] or [1,0,0] will also work. It's actually how the large building's electric grid works.
