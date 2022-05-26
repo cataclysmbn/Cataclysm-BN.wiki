@@ -3,8 +3,8 @@ Electric grids are electric connections within a building, similar to how all pa
 # Features
 
 Currently, only the following furniture interacts with an electric grid:
-* Mounted solar panel (like the one on top of Evac Center) produces energy
-* Mounted battery stores energy. When examining it, you receive information about power in a given battery and in the whole grid.
+* Mounted solar panel (like the one on top of the Evac Center) produces energy
+* Mounted battery stores energy - when examining it, you receive information about power in a given battery and in the whole grid.
 * Battery charger works like vehicle battery charger/recharging station. Place rechargeable batteries or items containing them into the recharger and power will be drained from mounted batteries to recharge those.
 * You can use voltmeter to tell electric grid connections and amount of energy stored.
 * Ovens work like hotplates, but with charges equal to charges of the grid
