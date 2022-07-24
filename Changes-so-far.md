@@ -9,7 +9,7 @@ Gameplay:
   * Starvation death now takes a week from fully fed
   * Removed slower hunger/thirst during sleep
 * Removed animal waste product mechanics
-* Removed random cold and flu
+* Removed tetanus, random cold and flu
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
 * Ranged in general:
   * Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
@@ -78,9 +78,10 @@ Performance:
 
 Ported from later versions of DDA:
 * Ground vehicle z-level transitions and z+1 bridges. Ramps can be enabled through "Z-levels" world setting, new bridge generation - through "Elevated bridges" mod.
-* Graphical overmap drawn with SDL using tiles.
-* Various under-the-hood improvements, such as refactors and optimizations
-* Hundreds of bugfixes and small changes
+* Graphical overmap drawn with SDL using sprites.
+* Improved autodrive.
+* Various under-the-hood improvements, such as refactors and optimizations.
+* Hundreds of bugfixes and small changes.
 
 Other:
 * 3rd party mods translation support
