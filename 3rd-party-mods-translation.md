@@ -1,4 +1,6 @@
-Below are simplified steps that most of the modders will be able to follow, this one is for Windows:
+The game allows 3rd party mods to ship their own translation files for any language the game supports.
+
+Below are simplified steps that most of the modders will be able to follow to set up translation workflow (this one is for Windows):
 
 1. Install Poedit (https://poedit.net/download)
 2. Install Python 3 (https://www.python.org/downloads/)
