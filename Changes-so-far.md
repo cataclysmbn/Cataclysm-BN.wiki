@@ -1,4 +1,4 @@
-Disclaimer: this is an incomplete list, see pull requests for all changes.
+This is an incomplete list compiled for convenience, see pull requests for all changes.
 
 Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
