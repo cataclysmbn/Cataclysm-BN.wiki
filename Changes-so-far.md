@@ -44,7 +44,7 @@ Gameplay:
   * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
 * Reworked helicopters
   * Every character/profession can use helicopters 
-  * It is possible to build helicopters, if you scavenge the blades from existing one
+  * It is possible to build helicopters, if you scavenge the blades from an existing one
   * Reduced helicopters fuel consumption to allow flying for ingame hours
   * Rotors no longer break from collisions
 * CBM installation is now guaranteed, but after that failure effects may still appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure - instead of doing fatal damage player will be infected. Damage to player body during operation failures is now affected by bionic installation difficulty.
