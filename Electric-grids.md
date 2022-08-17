@@ -47,8 +47,8 @@ And the oven furniture uses it as:
 ```
 Currently, the grid can only power fake items used as a part of a furniture.
 
-# Manually Adding Grids
-
+# Manually Adding Grids (for map desigh)
+**Warning: it is for map design. You can built grid in game without editing files.**
 If you build a new house, you'll find the new house doesn't have any electric grid.
 To use electric grid in your new house, you should get and edit the overmap file, which is stored in your game's save folder. It's name is o.0.1 or similar.
 What you need is:
