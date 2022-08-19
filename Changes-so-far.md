@@ -42,6 +42,7 @@ Gameplay:
   * Undirected mutations happen in bulk, their number based on time since last mutation.
   * Mutations tend towards "somewhat better than at start" point-wise, to compensate for the fact that most bad mutations are more bad than most good mutations are good
   * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
+* Angled vehicles don't develop "holes" in their normally-impenetrable walls. This affects all relevant game mechanics such as monster and player movement, line of sight calculation, light and scent propagation, etc.
 * Reworked helicopters
   * Every character/profession can use helicopters 
   * It is possible to build helicopters, if you scavenge the blades from an existing one
