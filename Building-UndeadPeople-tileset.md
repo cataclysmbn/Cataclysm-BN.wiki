@@ -1,7 +1,10 @@
 > 
 > 
+> Currently https://github.com/Theawesomeboophis working on UndeadPeople tileset.
+> His discord server: https://discord.gg/ftgMS5Rcsd
+
 > How do I set up compose.py and properly use unpacked?
-1) Fork repository https://github.com/Firestorm01X2/UndeadPeopleUnpacked . It contains unpacked tileset.
+1) Fork repository https://github.com/Theawesomeboophis/UndeadPeopleUnpacked . It contains unpacked tileset.
 2) https://www.python.org/downloads/ . Use latest version. Make sure to check "Add Python to PATH" in installer settings.
 3)  Install Libvips. Download it here: https://github.com/libvips/build-win64-mxe/releases . Grab vips-dev-w64-all-8.11.3.zip (or different version of it).
 Extract it to some directory (For example C:\vips) and add C:\vips\bin to Windows PATH.
