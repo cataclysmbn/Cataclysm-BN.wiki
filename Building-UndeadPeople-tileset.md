@@ -1,7 +1,7 @@
-> 
-> 
-> Currently https://github.com/Theawesomeboophis working on UndeadPeople tileset.
-> His discord server: https://discord.gg/ftgMS5Rcsd
+
+
+# Currently https://github.com/Theawesomeboophis working on UndeadPeople tileset.
+# His discord server: https://discord.gg/ftgMS5Rcsd
 
 > How do I set up compose.py and properly use unpacked?
 1) Fork repository https://github.com/Theawesomeboophis/UndeadPeopleUnpacked . It contains unpacked tileset.
