@@ -12,6 +12,7 @@ Gameplay:
   * It is possible to build helicopters, if you scavenge the blades from an existing one
   * Reduced helicopters fuel consumption to allow flying for ingame hours
   * Rotors no longer break from collisions
+  * Atomic Helicopter exist
 * Ranged in general:
   * Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
   * Headshots downgraded to crits with 150% damage (from >200%), grazing shots upgraded to 50% (was 0%-25%)
