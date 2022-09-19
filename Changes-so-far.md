@@ -7,7 +7,7 @@ Gameplay:
 * (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
 * Lower height levels (z-levels) drawn.
 * Angled vehicles don't develop "holes" in their normally-impenetrable walls. This affects all relevant game mechanics such as monster and player movement, line of sight calculation, light and scent propagation, etc.
-* Reworked helicopters
+* Reworked helicopters:
   * Every character/profession can use helicopters 
   * It is possible to build helicopters, if you scavenge the blades from an existing one
   * Reduced helicopters fuel consumption to allow flying for ingame hours
