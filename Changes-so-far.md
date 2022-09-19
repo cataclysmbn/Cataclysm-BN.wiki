@@ -6,7 +6,12 @@ Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
 * (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
 * Lower height levels (z-levels) drawn.
-* So called "vehicle gaps" in vehicles while turning no longer exist. Used solution without fake parts.
+* Angled vehicles don't develop "holes" in their normally-impenetrable walls. This affects all relevant game mechanics such as monster and player movement, line of sight calculation, light and scent propagation, etc.
+* Reworked helicopters
+  * Every character/profession can use helicopters 
+  * It is possible to build helicopters, if you scavenge the blades from an existing one
+  * Reduced helicopters fuel consumption to allow flying for ingame hours
+  * Rotors no longer break from collisions
 * Ranged in general:
   * Burst fire reworked: all shots fired at same accuracy, with recoil-dependent penalty to all of them. Penalty is of same magnitude as dispersion for most guns and can be 0 for lighter ones
   * Headshots downgraded to crits with 150% damage (from >200%), grazing shots upgraded to 50% (was 0%-25%)
@@ -36,12 +41,6 @@ Gameplay:
   * Undirected mutations happen in bulk, their number based on time since last mutation.
   * Mutations tend towards "somewhat better than at start" point-wise, to compensate for the fact that most bad mutations are more bad than most good mutations are good
   * Mutant toxins redesigned: will cause mutations once accumulated high enough, but cause no penalties
-* Angled vehicles don't develop "holes" in their normally-impenetrable walls. This affects all relevant game mechanics such as monster and player movement, line of sight calculation, light and scent propagation, etc.
-* Reworked helicopters
-  * Every character/profession can use helicopters 
-  * It is possible to build helicopters, if you scavenge the blades from an existing one
-  * Reduced helicopters fuel consumption to allow flying for ingame hours
-  * Rotors no longer break from collisions
 * CBM installation is now guaranteed, but after that failure effects may still appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure - instead of doing fatal damage player will be infected. Damage to player body during operation failures is now affected by bionic installation difficulty.
 * Turrets return fire against silent attackers, but not against attackers outside range. Also the code respects turrets' stats and skills better now.
 * Surgery trains first aid, scaling with target size and number of possible bionics.
