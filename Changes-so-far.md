@@ -7,7 +7,6 @@ Gameplay:
 * (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
 * Lower height levels (z-levels) drawn.
 * So called "vehicle gaps" in vehicles while turning no longer exist. Used solution without fake parts.
-* Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Note that freezers still work as intended and prevent rot, and fire makes you warm - removal affects food status mechanics but does not remove temperature effects completely.
 * Food:
   * Remove obesity mechanics and most of stomach mechanics
   * Starvation death now takes a week from fully fed
@@ -53,6 +52,7 @@ Gameplay:
 * CBM installation is now guaranteed, but after that failure effects may still appear. So even failed operation gives bionic to player in workable condition. CBM uninstallation still can fail completely. Autodoc can't instantly kill the player due to operation failure - instead of doing fatal damage player will be infected. Damage to player body during operation failures is now affected by bionic installation difficulty.
 * Turrets return fire against silent attackers, but not against attackers outside range. Also the code respects turrets' stats and skills better now.
 * Surgery trains first aid, scaling with target size and number of possible bionics.
+* Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Note that freezers still work as intended and prevent rot, and fire makes you warm - removal affects food status mechanics but does not remove temperature effects completely.
 
 
 Quality of life:
