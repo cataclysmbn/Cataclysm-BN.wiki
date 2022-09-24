@@ -27,7 +27,7 @@ Crash log contains backtrace after game crash. It's extremely helpful for solvin
 
 It's contained in a single file named `crash.log` which is located in user's `config` folder.
 
-Sometimes, if crash is "weird" enough, crash log is not generated.
+Sometimes, if crash is "weird" enough, or the executable was compiled without backtrace support, crash log is not generated.
 
 # Debug mode
 Not to de confused with [debug menu](#debug-menu), debug mode makes the game produce a lot of noisy messages in the log, and enables additional functionality in some UI windows.
