@@ -46,7 +46,7 @@ Also known as "cheat menu", not to be confused with [debug mode](#debug-mode). T
 
 ![image](https://user-images.githubusercontent.com/60584843/192119123-5aa81c1d-95c5-43ae-8b62-c2e494ead1a1.png)
 
-It's hidden by default. To access it, bind `Debug Menu` action to any key (`comes highly recommended where applicable), and then either press that key, or select `Debug Menu` entry from `Esc` menu.
+It's hidden by default. To access it, bind `Debug Menu` action to any key (backtick key \` is the usual choice), and then either press that key, or select `Debug Menu` entry from `Esc` menu.
 
 Most of the functionality there is clearly labeled and split into categories, feel free to explore.
 
