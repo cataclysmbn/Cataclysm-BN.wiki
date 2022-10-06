@@ -12,7 +12,7 @@ Gameplay is more important than realism.
 Realism isn't inherently wrong. But it often comes at the expense of the new player experience.
 So the fundamentals of Game Design are a priority for Cataclysm Bright Nights.
 
-Depth is preferable to complexity. But complexity is valuable as long as it isn't overwhelming. See porting principles 3 and 5. Complexity generally becomes overwhelming when there are two many things to track at the same time to be able to tell what is important. So then you have to put in more work than you want to, to understand and filter the information down to what matters. 
+Depth is preferable to complexity. But complexity is valuable as long as it isn't overwhelming. See porting principles 3 and 5. Complexity generally becomes overwhelming when there are too many things to track at the same time to be able to tell what is important. So then you have to put in more work than you want to, to understand and filter the information down to what matters. 
 
 Generally a cap should be set for how many things are displayed or being dealt with simultaneously. 
 
