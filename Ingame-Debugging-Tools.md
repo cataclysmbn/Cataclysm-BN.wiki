@@ -13,6 +13,14 @@ You can press `space` to dismiss the message, or `i` to dismiss the message and 
 
 You can suppress (at your own risk) all debug messages by running the game executable with `--dont-debugmsg` command line option.
 
+In code, you can invoke a debug message like this:
+```c++
+#include "debug.h" // See this header for details
+ . . .
+// 1st argument is a format string, see `string_formatter.h` for details
+debugmsg( "Failed to open file, code %d", 123 );
+```
+
 # Debug log
 Debug log contains various status messages produced by the game, including general info, warnings or hard errors. It's usually the go-to place for initial diagnostic of most bugs.
 
@@ -22,12 +30,24 @@ You can manually control debug log verbosity in game options (`Options` -> `Debu
 
 ![image](https://user-images.githubusercontent.com/60584843/192119510-adeb2df9-6698-452d-b68a-d329c3a71024.png)
 
+In code, you can print to the log like this:
+```c++
+#include "debug.h" // See this header for details
+ . . .
+// 1st argument is severity level, 2nd argument is category
+// Don't append a newline at the end, it will be done automatically.
+DebugLogFL( DL::Info, DC::Map ) << "My " << "logged" << " info!";
+```
+
+
 # Crash log
 Crash log contains backtrace after game crash. It's extremely helpful for solving crashes, as it essentially holds the info about what code (and where) experienced the crash.
 
 It's contained in a single file named `crash.log` which is located in user's `config` folder.
 
 Sometimes, if crash is "weird" enough, or the executable was compiled without backtrace support, crash log is not generated.
+
+In code, you don't have to add any special logic for crash traces, but the build must have backtraces enabled. Some builds also support optional `libbacktace` that may make the backtraces more readable. If it takes a long time (up to half a minute) to generate backtraces on Linux, consider compiling with `clang++` instead of `g++`.
 
 # Debug mode
 Not to be confused with [debug menu](#debug-menu), debug mode makes the game produce a lot of noisy messages in the log, and enables additional functionality in some UI windows.
@@ -41,8 +61,10 @@ Debug messages are mostly pertaining to vehicle, effect, sound and NPC processin
 
 To access debug mode switch, bind `Toggle Debug Mode` action to some key while in "default" mode (terrain view with character in the center who you control). Reminder: you can access keybinds list by pressing `?`.
 
+In code, you can check for debug mode via `debug_mode` variable found in `cached_options.h`. 
+
 # Debug menu
-Also known as "cheat menu", not to be confused with [debug mode](#debug-mode). The best friend of any contributor.
+Also known as "cheat menu", not to be confused with [debug mode](#debug-mode). The best friend when it comes to testing.
 
 ![image](https://user-images.githubusercontent.com/60584843/192119123-5aa81c1d-95c5-43ae-8b62-c2e494ead1a1.png)
 
