@@ -5,15 +5,16 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 Changelog Stable v 0.2
 * AI now can target and shoot moving cars
 * Added new electric grid appliances
+* Most of the building contains built in electric grids
 * Added hauler bot
 * Finished ammo and armor rebalance. Armour piercing ammunition now more effective againt armored targets, but armor in certain cases provedes somewhat better protection against gunshots. Changes included reworked power armor stats,
 * Updated DinoMod
 * Added missing roofs to a lot of buildings
-* Most of the building contains built in electric grids
-* Food items now show how temperature affects it rot.
-* Graphical overmap now enabled by default.
+* Food items now show how temperature affects it rot
+* Graphical overmap now enabled by default
 * Fixed bugs with  "vehicles diagonal holes"
 * Reorganized mod resources. All Bright Nights resources now labeled with unique id
+* A lot of bugfixes and infrastructure improvements
 
 
 
