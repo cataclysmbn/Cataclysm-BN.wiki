@@ -19,6 +19,7 @@ Changelog Stable v 0.2
 
 
 Changelog Stable v 0.1
+
 Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
 * (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
