@@ -2,6 +2,22 @@ This is an incomplete list compiled for convenience, see pull requests for all c
 
 Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
+Changelog Stable v 0.2
+* AI now can target and shoot moving cars
+* Added new electric grid appliances
+* Added hauler bot
+* Finished ammo and armor rebalance. Armour piercing ammunition now more effective againt armored targets, but armor in certain cases provedes somewhat better protection against gunshots. Changes included reworked power armor stats,
+* Updated DinoMod
+* Added missing roofs to a lot of buildings
+* Most of the building contains built in electric grids
+* Food items now show how temperature affects it rot.
+* Graphical overmap now enabled by default.
+* Fixed bugs with  "vehicles diagonal holes"
+* Reorganized mod resources. All Bright Nights resources now labeled with unique id
+
+
+
+Changelog Stable v 0.1
 Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
 * (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
