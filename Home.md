@@ -27,3 +27,5 @@ Find a way to stop the Cataclysm... or become one of its strongest monsters.
 ## [Failed to create glyph error](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Failed-to-create-glyph-error)
 
 ## [Building UndeadPeople tileset](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Building-UndeadPeople-tileset)
+
+## [New player guide](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/New-player-guide)
