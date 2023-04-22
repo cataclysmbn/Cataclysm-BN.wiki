@@ -20,7 +20,7 @@ Good names:
 
 # Types
 
-* Avoid pointers, instead use references, `cata::optional` or even a function overload where possible
+* Avoid pointers, instead use references, `std::optional` or even a function overload where possible
 * Avoid using `std::pair` and `std::tuple` in headers, instead create a named struct
 * Avoid using `int` or `std::string` where an `enum class` would work
 
