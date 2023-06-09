@@ -28,21 +28,21 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Adjustments to mi-go locations, atmosphere field.
 
 
-Quality of Life:
+## Quality of Life:
 * Added ability Submit bug report directly from game.
 * Reduce blinking effects speed (300 -> 800ms), and add an option to change it in game.
 * Deactivate pet robots in pet menu instead of query.
 * While flying, warn when letting go of control or stop driving.
 
 
-Infrastructure:
+## Infrastructure:
 * Migrate to C++17.
 * Implement relic recharge.
 * Grid constructions now use workshop category.
 * Allow marking construction recipes as favorite, sort recipes by name in construction UI.
 
 
-New Content:
+## New Content:
 * Added new electric grid appliances.
 * Adds grid forge rigs, chemistry sets, and chemlabs.
 * Added hauler bot.
@@ -52,7 +52,7 @@ New Content:
 * Add mountable autodoc and autodoc couch.
 
 
-Ported from later versions of DDA:
+## Ported from later versions of DDA:
 * Port complete leash and lead system.
 * Port over fix for spellcasting monsters and summon spells.
 * Updated DinoMod.
@@ -62,15 +62,15 @@ Ported from later versions of DDA:
 * Port Barbaran Montante and rebalance. 
 
 
-Other:
+## Other:
 * Add missing damage sources kills and suicide to kills list.
 
 
 
 
-Changelog Stable v 0.1
+# Changelog Stable v 0.1
 
-Gameplay:
+## Gameplay:
 * Victory condition: <details><summary>spoilers</summary>Somewhere in the rectangular region of the overmap from (0'0, 0'0) to (0'179, 0'179), there's a central lab (accessible from a tile named "access shaft" on z = -1) that has a red-colored "L" tile at its bottom z-level. Find the lab, reach the bottom, then either sacrifice your own life or put in a mininuke.</details>
 * (Currently WIP, but already functional) Electric grid system, without use of vehicles, but able to connect to them. See [Electric Grids page](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Electric-grids) for more info.
 * Lower height levels (z-levels) drawn.
@@ -123,7 +123,7 @@ Gameplay:
 * Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Note that freezers still work as intended and prevent rot, and fire makes you warm - removal affects food status mechanics but does not remove temperature effects completely.
 
 
-Quality of life:
+## Quality of life:
 * Crafting defaults to in inventory/on the ground, best workbench in radius is used anyway
 * Can read items on the floor, in vehicles etc. Reading doesn't automatically pick up books, but leaves them on the spot.
 * Crafting in progress displays time left and crafting modifiers
@@ -137,26 +137,26 @@ Quality of life:
 * Added accurate firearm dispersion/recoil stats that include all the modifiers (from skill, bionics, encumbrance and so on)
 
 
-New content:
+## New content:
 * Medical zombie tree, focused on debuffing
 * New automated gun turrets replacing CROWS based ones. Less deadly, but don't drop tons of valuable rifle ammo.
 * Bionic scanner, to detect which corpses are worth cutting up
 
-Performance:
+## Performance:
 * Fires do not produce hot air and smoke, no longer affected by wind
 * Option to disable event bus system (in Debug tab) - removes one big cycle hog, but also achievements and statistics
 * Food isn't affected by radiant heat or hot air
 * Removed slow fd_clairvoyant check which only benefited Magiclysm, but slowed down everyone
 * Cache list of all vehicles on map, since getting it is slow in 3D mode
 
-Ported from later versions of DDA:
+## Ported from later versions of DDA:
 * Ground vehicle z-level transitions and z+1 bridges. Ramps can be enabled through "Z-levels" world setting, new bridge generation - through "Elevated bridges" mod.
 * Graphical overmap drawn with SDL using sprites.
 * Improved autodrive.
 * Various under-the-hood improvements, such as refactors and optimizations.
 * Hundreds of bugfixes and small changes.
 
-Other:
+## Other:
 * 3rd party mods translation support
 * UnDeadPeople tileset included
 * Restored atomic cars
