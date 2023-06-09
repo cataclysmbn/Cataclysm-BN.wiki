@@ -2,9 +2,9 @@ This is an incomplete list compiled for convenience, see pull requests for all c
 
 Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
-Changelog Stable v 0.2
+# Changelog Stable v 0.2
 
-Gameplay:
+## Gameplay:
 * Rework teleglow, nether attention, stare monattack.
 * AI now can target and shoot moving cars.
 * Food items now show how temperature affects it rot.
@@ -15,7 +15,7 @@ Gameplay:
 * Add the ability to mark items as favorite from the multidrop menu.
 
 
-Balance:
+## Balance:
 * Finished ammo and armor rebalance. Armour piercing ammunition now more effective agaisnt armored targets, but armor in certain cases provides somewhat better protection against gunshots. Changes included reworked power armor stats.
 * remove glare protection requirement for forged frames.
 * Make bicycle alternators (dynamos) craftable.
