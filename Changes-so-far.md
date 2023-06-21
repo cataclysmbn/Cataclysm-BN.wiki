@@ -120,7 +120,7 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Removed animal waste product mechanics
 * Removed tetanus, random cold and flu
 * Fungal spores no longer spawn fungaloids, fungal disease doesn't break arms
-* Removed food freezing/heating/mushy mechanics, rot still affected by temperature. Note that freezers still work as intended and prevent rot, and fire makes you warm - removal affects food status mechanics but does not remove temperature effects completely.
+* Reworked food temerature mechanics. Removed "mushy" mechanics. Rot still affected by temperature. Note that freezers still work as intended and prevent rot, and fire makes you warm.
 
 
 ## Quality of life:
