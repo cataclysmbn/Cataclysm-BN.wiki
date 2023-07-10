@@ -8,6 +8,8 @@ Fight to defeat or escape from a wide variety of powerful monstrosities, from zo
 
 Find a way to stop the Cataclysm... or become one of its strongest monsters.
 
+## [Updating the game](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Updating-the-game)
+
 ## [Design document](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Design-document)
 
 ## [Changes so far](https://github.com/cataclysmbnteam/Cataclysm-BN/wiki/Changes-so-far)
