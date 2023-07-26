@@ -2,6 +2,20 @@ This is an incomplete list compiled for convenience, see pull requests for all c
 
 Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
+# Changelog Stable v 0.3
+
+## Gameplay:
+* Ferals faction added to the game.
+* New scenario: Play as Feral and befriend with zombies (on certain conditions).
+* Added ability to manually connect and disconnect multiple power grids via voltmeter and some materials.
+* Added shields to the game.
+* Improved mechs.
+* Added craftable helicopter rotors.
+* Added new CBMs. Some CBMs ported from existing mods.
+
+TODO: Add more info
+
+
 # Changelog Stable v 0.2
 
 ## Gameplay:
@@ -14,6 +28,7 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Melee skill actually impacts attack stamina usage.
 * Add the ability to mark items as favorite from the multidrop menu.
 
+## Quality of Life:
 
 ## Balance:
 * Finished ammo and armor rebalance. Armour piercing ammunition now more effective agaisnt armored targets, but armor in certain cases provides somewhat better protection against gunshots. Changes included reworked power armor stats.
