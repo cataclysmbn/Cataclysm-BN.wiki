@@ -12,6 +12,8 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Improved mechs.
 * Added craftable helicopter rotors.
 * Added new CBMs. Some CBMs ported from existing mods.
+* Lab Finale Rework.
+* A lot of locations reworked and improved.
 
 TODO: Add more info
 
