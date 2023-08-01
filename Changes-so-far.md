@@ -5,17 +5,47 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 # Changelog Stable v 0.3
 
 ## Gameplay:
-* Ferals faction added to the game.
 * New scenario: Play as Feral and befriend with zombies (on certain conditions).
 * Added ability to manually connect and disconnect multiple power grids via voltmeter and some materials.
 * Added shields to the game.
+* Further improvements to Rule of Cool explosions:
+    * Chain explosions
+    * Items turn into shrapnel
+    * Custom animations
+
+
+## Balance:
 * Improved mechs.
 * Added craftable helicopter rotors.
-* Added new CBMs. Some CBMs ported from existing mods.
-* Lab Finale Rework.
-* A lot of locations reworked and improved.
+* Water cannons can now fire acid.
+* Buffed water purification methods.
+* Yet more tweaks to bows (decreased damage, strength cap is now a soft cap)
+* Tweaked power armor spawn locations
 
-TODO: Add more info
+
+## New content:
+* Added new CBMs. Some CBMs ported from existing mods.
+* A lot of locations reworked and improved.
+* Expansion to the Old Guard faction.
+
+
+
+## Infrastructure:
+* Lab Finale rework.
+* Updates to build files.
+* Weapon categories for martial arts and gunmods (eases mod integrations)
+
+
+## Bugfixes:
+* Multiple bugfixes related to NPC AI weapon selection and ranged attacks
+* Fixes to off-road vehicle behavior
+* Fix to the long-standing issue when not all overmap specials could spawn if there were too many mods enabled
+* Fixes to monster attacks and movement over z-levels
+
+
+## Ported from later versions of DDA:
+* Feral humans (with additional tweaks).
+* Additional achievements.
 
 
 # Changelog Stable v 0.2
@@ -29,8 +59,6 @@ TODO: Add more info
 * Allows pushing vehicles over ramps. 
 * Melee skill actually impacts attack stamina usage.
 * Add the ability to mark items as favorite from the multidrop menu.
-
-## Quality of Life:
 
 ## Balance:
 * Finished ammo and armor rebalance. Armour piercing ammunition now more effective agaisnt armored targets, but armor in certain cases provides somewhat better protection against gunshots. Changes included reworked power armor stats.
