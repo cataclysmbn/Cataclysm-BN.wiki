@@ -9,9 +9,9 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Added ability to manually connect and disconnect multiple power grids via voltmeter and some materials.
 * Added shields to the game.
 * Further improvements to Rule of Cool explosions:
-    * Chain explosions
-    * Items turn into shrapnel
-    * Custom animations
+    * Chain explosions.
+    * Items turn into shrapnel.
+    * Custom animations.
 
 
 ## Balance:
@@ -19,8 +19,8 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Added craftable helicopter rotors.
 * Water cannons can now fire acid.
 * Buffed water purification methods.
-* Yet more tweaks to bows (decreased damage, strength cap is now a soft cap)
-* Tweaked power armor spawn locations
+* Yet more tweaks to bows (decreased damage, strength cap is now a soft cap).
+* Tweaked power armor spawn locations.
 
 
 ## New content:
