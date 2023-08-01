@@ -33,7 +33,7 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 ## Infrastructure:
 * Lab Finale rework.
 * Updates to build files.
-* Weapon categories for martial arts and gunmods (eases mod integrations)
+* Weapon categories for martial arts and gunmods (eases mod integrations).
 
 
 ## Bugfixes:
