@@ -37,10 +37,10 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
 
 ## Bugfixes:
-* Multiple bugfixes related to NPC AI weapon selection and ranged attacks
-* Fixes to off-road vehicle behavior
-* Fix to the long-standing issue when not all overmap specials could spawn if there were too many mods enabled
-* Fixes to monster attacks and movement over z-levels
+* Multiple bugfixes related to NPC AI weapon selection and ranged attacks.
+* Fixes to off-road vehicle behavior.
+* Fix to the long-standing issue when not all overmap specials could spawn if there were too many mods enabled.
+* Fixes to monster attacks and movement over z-levels.
 
 
 ## Ported from later versions of DDA:
