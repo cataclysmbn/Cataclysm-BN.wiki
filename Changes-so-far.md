@@ -34,6 +34,8 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 * Lab Finale rework.
 * Updates to build files.
 * Weapon categories for martial arts and gunmods (eases mod integrations).
+* Allow NPCs to use all bionic weapons not just the hardcoded list.
+* Improve code for NPC method of attack, generally improving their ability to choose weapons and attacks. Allows them to reload magazines and perform combat reloads with single shot weapons.
 
 
 ## Bugfixes:
