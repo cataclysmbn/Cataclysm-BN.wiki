@@ -6,7 +6,7 @@ This is an incomplete list compiled for convenience, see pull requests for all c
 
 Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 
-# Changelog Stable v 0.3
+# Changelog Stable v 0.4
 
 ## Gameplay:
 
