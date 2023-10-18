@@ -1,4 +1,4 @@
-## This page is migrated to http://localhost:4321/en/game/changelog/
+## [This page is migrated to https://docs.cataclysmbn.org/en/game/changelog/](https://docs.cataclysmbn.org/en/game/changelog/)
 
 ---
 
