@@ -9,6 +9,20 @@ Starts with revision 10614 (just before pockets) of CleverRaven/Cataclysm-DDA.
 # Changelog Stable v 0.3
 
 ## Gameplay:
+
+## Balance:
+
+## New content:
+
+## Infrastructure:
+
+## Bugfixes:
+
+## Ported from later versions of DDA:
+
+# Changelog Stable v 0.3
+
+## Gameplay:
 * New scenario: Play as Feral and befriend with zombies (on certain conditions).
 * Added ability to manually connect and disconnect multiple power grids via voltmeter and some materials.
 * Added shields to the game.
