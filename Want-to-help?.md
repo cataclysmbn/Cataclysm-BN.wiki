@@ -1,4 +1,4 @@
-I appreciate help, especially with:
+We appreciate help, especially with:
 
 * Reporting bugs. Including ones inherited from DDA.
 * Identifying problems that aren't bugs. Misleading descriptions, values that are clearly off compared to similar cases, grammar mistakes, UI wonkiness that has an obvious solution.
