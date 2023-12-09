@@ -1,4 +1,4 @@
-Feel free contact us on discord: https://discord.com/invite/XW7XhXuZ89
+Feel free contact us on discord: https://discord.gg/XW7XhXuZ89
 
 We appreciate help, especially with:
 * Reporting bugs. Including ones inherited from DDA.
