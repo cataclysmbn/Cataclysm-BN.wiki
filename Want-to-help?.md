@@ -1,5 +1,6 @@
-We appreciate help, especially with:
+Feel free contact us on discord: https://discord.com/invite/XW7XhXuZ89
 
+We appreciate help, especially with:
 * Reporting bugs. Including ones inherited from DDA.
 * Identifying problems that aren't bugs. Misleading descriptions, values that are clearly off compared to similar cases, grammar mistakes, UI wonkiness that has an obvious solution.
 * Making useless things useful or putting them on a blacklist. Adding deconstruction recipes for things that should have them but don't, replacing completely redundant items with their generic versions (say, "tiny marked bottle" with just "tiny bottle") in spawn lists.
