@@ -1,3 +1,4 @@
+Instructions are here: https://docs.cataclysmbn.org/
 Feel free contact us on discord: https://discord.gg/XW7XhXuZ89
 
 We appreciate help, especially with:
